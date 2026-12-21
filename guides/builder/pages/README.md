@@ -13,3 +13,7 @@ Lay out a page, add controls, and see the saved result in Preview.
 - [Try a File Uploader in Preview](try-a-file-picker-in-preview.md)
 
 [All Builder guides](../README.md)
+
+## Guide links
+
+- [Check a page layout at different widths](check-layout-at-different-widths.md)
