@@ -9,3 +9,7 @@ Open a Manual Docs project with two pages under the same parent.
 
 The sidebar keeps the new order and the moved page keeps its saved content.
 
+## Next steps
+
+- [Create pages in a Manual Docs project](create-manual-docs-pages.md)
+- [Browse this topic](README.md)

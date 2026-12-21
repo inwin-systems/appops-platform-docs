@@ -1,12 +1,3 @@
 # Preview saved Manual Docs pages
 
-Open a Manual Docs project with saved pages.
-
-1. Select a page and choose Preview site.
-2. Check the saved content and the page hierarchy in the sidebar.
-3. Use Previous or Next when available to open a neighboring page.
-4. Reload the preview to verify the address and content, then return to the editor.
-
-The preview shows the saved page and its navigation.
-
-![Reader preview showing saved sample documentation](images/preview-manual-docs-1.png)
+This guide has moved. [Open the current guide](docs/preview-manual-docs.md).

@@ -1,11 +1,21 @@
 # AppOps guides
 
-Choose the step you want to take. You can explore the public site and read about academic collaboration before signing in.
+Find help with getting access, building in Designer, or managing your workspace.
 
-| I want to… | Start here |
+## Start here
+
+- [Explore the AppOps home page](guides/getting-started/explore-the-appops-home-page.md) to see what you can do before signing in.
+- [Request early access](guides/getting-started/request-access.md) if you need an account.
+- [Sign in to AppOps](guides/getting-started/sign-in.md) and [find your organization](guides/organizations/find-an-organization.md) if you already have access.
+
+## Choose a task
+
+| I want to… | Guides |
 | --- | --- |
-| Find the access form on a computer or phone | [Request early access](guides/request-access.md) |
-| Return to a workspace or follow a shared link | [Sign in to AppOps](guides/sign-in.md) |
-| Check which organization I can use | [Find an organization](guides/organizations.md) |
-| Explore engineering projects with my institution | [Use AppOps Academia](guides/academia.md) |
-| Make the site easier to read | [Change the appearance](guides/appearance.md) |
+| Explore AppOps, sign in, or change the appearance | [Getting started](guides/getting-started/README.md) |
+| Find an organization or open Tenant Admin | [Organizations](guides/organizations/README.md) |
+| Work with services, pages, data, flows, or components | [Builder](guides/builder/README.md) |
+| Write and preview documentation | [Docs](guides/docs/README.md) |
+| Explore projects with my institution | [Academia](guides/academia/README.md) |
+
+[Find a guide by its previous address](guides/previous-links/README.md).

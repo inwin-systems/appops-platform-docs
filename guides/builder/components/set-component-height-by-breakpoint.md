@@ -9,3 +9,7 @@ Open a draft custom component in Component Editor with a Container in its layout
 
 Each breakpoint retains the height you set for it.
 
+## Next steps
+
+- [Check the component creation options](check-component-creation-options.md)
+- [Browse this topic](README.md)
