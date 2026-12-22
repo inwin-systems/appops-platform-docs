@@ -11,3 +11,7 @@ Inspect entity definitions and work with records in an app.
 - [Inspect owned data in DB Store](inspect-owned-data-in-db-store.md)
 
 [All Builder guides](../README.md)
+
+## Guide links
+
+- [View saved query results full screen](view-query-results-full-screen.md)
