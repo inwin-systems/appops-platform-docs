@@ -8,3 +8,7 @@ Explore AppOps, request access, or return to your workspace.
 - [Change the appearance](appearance.md)
 
 [All AppOps guides](../../README.md)
+
+## Guide links
+
+- [Sign out of AppOps](sign-out-of-appops.md)
